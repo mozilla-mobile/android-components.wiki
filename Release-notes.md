@@ -4,5 +4,9 @@
 
 # 0.2.2
 
+* Compiled against:
+  * Android support libraries 27.1.0
+  * Kotlin Standard library 1.2.30
+
 * First release with synchronized version numbers.
 
