@@ -1,4 +1,8 @@
-# 0.3 (DRAFT / UNRELEASED)
+# 0.3 (DRAFT / IN DEVELOPMENT / UNRELEASED)
+
+* Compiled against:
+  * Android support libraries x.y.z
+  * Kotlin Standard library x.y.z
 
 * New component: **ui-autocomplete** - A set of components to provide autocomplete functionality.
 
