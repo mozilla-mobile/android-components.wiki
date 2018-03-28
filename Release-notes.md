@@ -1,4 +1,4 @@
-# 0.3 (DRAFT / IN DEVELOPMENT / UNRELEASED)
+# 0.3 (IN DEVELOPMENT / UNRELEASED)
 
 * Compiled against:
   * Android support libraries x.y.z
