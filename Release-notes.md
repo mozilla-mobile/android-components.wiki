@@ -1,7 +1,5 @@
 # 0.3 (IN DEVELOPMENT / UNRELEASED)
 
-* [Milestone](https://github.com/mozilla-mobile/android-components/milestone/1)
-
 * Compiled against:
   * Android support libraries x.y.z
   * Kotlin Standard library x.y.z
