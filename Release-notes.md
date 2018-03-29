@@ -4,7 +4,7 @@
   * Android support libraries x.y.z
   * Kotlin Standard library x.y.z
 
-* New component: **ui-autocomplete** - A set of components to provide autocomplete functionality. **InlineAutocompleteEditText** is a Kotlin version of the inlne autocomplete widget we have been using in Firefox for Android and Focus/Klar for Android.
+* New component: **ui-autocomplete** - A set of components to provide autocomplete functionality. **InlineAutocompleteEditText** is a Kotlin version of the inline autocomplete widget we have been using in Firefox for Android and Focus/Klar for Android.
 
 # 0.2.2
 
