@@ -4,6 +4,8 @@
 
 # 0.3
 
+* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.2.2...v0.3)
+
 * Compiled against:
   * Android support libraries 27.1.1
   * Kotlin Standard library 1.2.30
