@@ -4,8 +4,6 @@
 
 # 0.3
 
-* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.2.2...v0.3)
-
 * Compiled against:
   * Android support libraries 27.1.1
   * Kotlin Standard library 1.2.30
@@ -14,6 +12,8 @@
 * New component: **ui-autocomplete** - A set of components to provide autocomplete functionality. **InlineAutocompleteEditText** is a Kotlin version of the inline autocomplete widget we have been using in Firefox for Android and Focus/Klar for Android.
 * New component: **browser-domains** - Localized and customizable domain lists for auto-completion in browsers.
 * New components (Planning phase; Not for consumption yet): engine, engine-gecko, session, toolbar
+
+* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.2.2...v0.3)
 
 # 0.2.2
 
