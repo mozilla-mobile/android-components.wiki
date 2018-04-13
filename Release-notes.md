@@ -1,5 +1,11 @@
 # 0.4 (IN DEVELOPMENT / UNRELEASED)
 
+* Compiled against:
+  * Android support libraries 27.1.1
+  * Kotlin Standard library 1.2.31
+  * Kotlin coroutines 0.22.5
+
+* _ui-colors_ module (org.mozilla.photon:colors) no includes all photon colors.
 * ...
 
 # 0.3
