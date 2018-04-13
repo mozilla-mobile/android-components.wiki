@@ -1,4 +1,4 @@
-**_ - - DRAFT - - _**
+_This is a draft._
 
 # 💚 Kotlin 
 
