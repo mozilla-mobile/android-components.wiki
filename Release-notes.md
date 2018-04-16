@@ -6,7 +6,7 @@
   * Kotlin coroutines 0.22.5
 
 * **ui-colors** module (org.mozilla.photon:colors) now includes all photon colors.
-* ...
+* Multiple (Java/Kotlin) package names have been changed to match the naming of the module. Module names usually follow the template "$group-$name" and package names now follow the same scheme: "mozilla.components.$group.$name". For example the code of the "browser-toolbar" module now lives in the "mozilla.components.browser.toolbar" package. The group and artifacts Ids in Maven/Gradle have not been changed at this time.
 
 # 0.3
 
