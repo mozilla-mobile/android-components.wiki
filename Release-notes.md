@@ -1,4 +1,13 @@
-# 0.4 (IN DEVELOPMENT / UNRELEASED)
+# 0.5  (IN DEVELOPMENT / UNRELEASED)
+
+* Compiled against:
+  * Android support libraries x.x.x
+  * Kotlin Standard library x.x.x
+  * Kotlin coroutines x.x.x
+
+* ...
+
+# 0.4
 
 * Compiled against:
   * Android support libraries 27.1.1
