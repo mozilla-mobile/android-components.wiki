@@ -18,7 +18,9 @@
 * **browser-domains**: Auto-completion of full URLs (instead of just domains) is now supported.
 * **ui-colors** module (org.mozilla.photon:colors) now includes all photon colors.
 * **ui-fonts**: New module - Convenience accessor for fonts used by Mozilla.
-* Multiple (Java/Kotlin) package names have been changed to match the naming of the module. Module names usually follow the template "$group-$name" and package names now follow the same scheme: "mozilla.components.$group.$name". For example the code of the "browser-toolbar" module now lives in the "mozilla.components.browser.toolbar" package. The group and artifacts Ids in Maven/Gradle have not been changed at this time. 
+* Multiple (Java/Kotlin) package names have been changed to match the naming of the module. Module names usually follow the template "$group-$name" and package names now follow the same scheme: "mozilla.components.$group.$name". For example the code of the "browser-toolbar" module now lives in the "mozilla.components.browser.toolbar" package. The group and artifacts Ids in Maven/Gradle have not been changed at this time.
+
+* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.3...v0.4)
 
 # 0.3
 
