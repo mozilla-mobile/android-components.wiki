@@ -1,4 +1,4 @@
-# 0.5  (IN DEVELOPMENT / UNRELEASED)
+# 0.5
 
 * Compiled against:
   * Android support libraries 27.1.1
