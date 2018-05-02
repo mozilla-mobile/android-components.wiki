@@ -1,11 +1,18 @@
 # 0.5  (IN DEVELOPMENT / UNRELEASED)
 
 * Compiled against:
-  * Android support libraries x.x.x
-  * Kotlin Standard library x.x.x
-  * Kotlin coroutines x.x.x
+  * Android support libraries 27.1.1
+  * Kotlin Standard library 1.2.41
+  * Kotlin coroutines 0.22.5
 
-* ...
+* **browser-domains**: Simplified API of `DomainAutoCompleteProvider` which now uses a dedicated result type instead of a callback and typealias.
+* **browser-toolbar**: Added various enhancements to support edit and display mode and to navigate back/forward.
+* **feature-session**: Added `SessionIntentProcessor` which provides reuseable functionality to handle incoming intents.
+* **sample-browser**: Sample application now handles the device back button and reacts to incoming (ACTION_VIEW) intents.
+* **support-ktx**: Added extension methods to `View` for converting dp to pixels (`View.dp`), showing and hiding the keyboard (`View.showKeyboard` and `View.hideKeyboard`).
+* **service-telemetry**: New component - A generic library for generating and sending telemetry pings from Android applications to Mozilla's telemetry service.
+* **ui-icons**: New component - A collection of often used browser icons.
+* **ui-progress**: New component - An animated progress bar following the Photon Design System.
 
 # 0.4
 
