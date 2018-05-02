@@ -14,6 +14,8 @@
 * **ui-icons**: New component - A collection of often used browser icons.
 * **ui-progress**: New component - An animated progress bar following the Photon Design System.
 
+* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.4...v0.5)
+
 # 0.4
 
 * Compiled against:
