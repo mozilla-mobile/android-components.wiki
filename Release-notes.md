@@ -4,6 +4,10 @@
   * Android support libraries 27.1.1
   * Kotlin Standard library 1.2.41
   * Kotlin coroutines 0.22.5
+  * GeckoView Nightly
+    * date: 2018.04.10
+    * version: 61.0.20180410100334
+    * revision: a8061a09cd7064a8783ca9e67979d77fb52e001e
 
 * **browser-domains**: Simplified API of `DomainAutoCompleteProvider` which now uses a dedicated result type instead of a callback and typealias.
 * **browser-toolbar**: Added various enhancements to support edit and display mode and to navigate back/forward.
