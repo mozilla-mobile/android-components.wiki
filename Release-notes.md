@@ -18,7 +18,7 @@
 
 # 0.5
 
-Due to a packaging bug this release is not usable. Please use 0.5.1 instead.
+_Due to a packaging bug this release is not usable. Please use 0.5.1 instead._
 
 # 0.4
 
