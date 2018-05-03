@@ -1,4 +1,4 @@
-# 0.5
+# 0.5.1
 
 * Compiled against:
   * Android support libraries 27.1.1
@@ -15,6 +15,10 @@
 * **ui-progress**: New component - An animated progress bar following the Photon Design System.
 
 * [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.4...v0.5)
+
+# 0.5
+
+Due to a packaging bug this release is not usable. Please use 0.5.1 instead.
 
 # 0.4
 
