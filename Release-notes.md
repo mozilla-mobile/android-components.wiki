@@ -1,3 +1,22 @@
+# 0.6 (in progress)
+
+* Compiled against:
+  * Android support libraries 27.1.1
+  * Kotlin Standard library 1.2.41
+  * Kotlin coroutines 0.22.5
+  * GeckoView Nightly
+    * date: 2018.05.16
+    * version: 62.0.20180516100458
+    * revision: dedd25bfd2794eaba95225361f82c701e49c9339
+
+* **browser-menu**: New component - A generic menu with customizable items for browser toolbars.
+* **concept-session-storage**: New component - Abstraction layer for hiding the actual session storage implementation.
+* **feature-session**: Added `DefaultSessionStorage` which is used if no other implementation of `SessionStorage` from the new concept module is provided. Introduced a new `SessionProvider` type which simplifies the API for use cases and components and removed the `SessionMapping` type as it's no longer needed.
+* **support-ktx**: Added extension methods to `View` for checking visibility (`View.isVisible`, `View.isInvisible` and `View.isGone`).
+* **samples-browser**: Use new browser menu component and switch to Gecko as default engine.
+
+* [Commits](https://github.com/mozilla-mobile/android-components/compare/v0.6...v0.5.1)
+
 # 0.5.1
 
 * Compiled against:
