@@ -1,4 +1,4 @@
-# 0.6 (in progress)
+# 0.6
 
 * Compiled against:
   * Android support libraries 27.1.1
