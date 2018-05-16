@@ -11,7 +11,7 @@
 
 * **browser-menu**: New component - A generic menu with customizable items for browser toolbars.
 * **concept-session-storage**: New component - Abstraction layer for hiding the actual session storage implementation.
-* **feature-session**: Added `DefaultSessionStorage` which is used if no other implementation of `SessionStorage` from the new concept module is provided. Introduced a new `SessionProvider` type which simplifies the API for use cases and components and removed the `SessionMapping` type as it's no longer needed.
+* **feature-session**: Added `DefaultSessionStorage` which is used if no other implementation of `SessionStorage` (from the new concept module) is provided. Introduced a new `SessionProvider` type which simplifies the API for use cases and components and removed the `SessionMapping` type as it's no longer needed.
 * **support-ktx**: Added extension methods to `View` for checking visibility (`View.isVisible`, `View.isInvisible` and `View.isGone`).
 * **samples-browser**: Use new browser menu component and switch to Gecko as default engine.
 
